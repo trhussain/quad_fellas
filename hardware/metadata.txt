@@ -1,0 +1,3 @@
+Black PCB Color 
+White Silkscreen Color
+138 mm x 138 mm
